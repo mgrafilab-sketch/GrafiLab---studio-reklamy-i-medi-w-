@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GrafiLab – Agencja Reklamowa</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      background-color: #f8f8f8;
+      margin: 0;
+      padding: 0;
+      color: #333;
+    }
+    .container {
+      max-width: 600px;
+      margin: 50px auto;
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      padding: 30px;
+    }
+    h1 {
+      color: #000;
+    }
+    p {
+      font-size: 1.1em;
+      line-height: 1.6em;
+    }
+    .links a {
+      display: block;
+      margin: 10px auto;
+      padding: 10px;
+      width: 80%;
+      background: #000;
+      color: white;
+      text-decoration: none;
+      border-radius: 6px;
+      transition: 0.3s;
+    }
+    .links a:hover {
+      background: #444;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>GrafiLab</h1>
+    <p>Agencja reklamowa tworząca spójny wizerunek Twojej marki. Gadżety reklamowe, ulotki, wizytówki, projekty graficzne i obsługa mediów społecznościowych.</p>
+
+    <div class="links">
+      <a href="https://instagram.com/https://www.instagram.com/_grafilab_" target="_blank">📸 Instagram</a>
+      <a href="https://facebook.com/https://www.facebook.com/profile.php?id=61579801918126" target="_blank">📘 Facebook</a>
+      <a href="mailto:mgrafilab@gmail.com">✉️ Napisz do nas</a>
+    </div>
+  </div>
+</body>
+</html>
